@@ -1,8 +1,9 @@
-## 👟**GaboJa GO! 👟**
+## 👟 **GaboJa GO  👟**
 * 지성인으로서 행동한다
 * 경어를 사용한다.
 * 부정적인 언어를 사용하지 않는다 
 * 긍정적인 마인드
+<br>
 
 ## **루틴**
 * 9:00 am 진행상황 보고 및 금일 목표 설정 & 레포 싱크 맞추기
@@ -10,12 +11,14 @@
 * 18:00 pm ~ 20:00 pm 저녁 시간 및 간단한 휴식 및 운동
 * 20:00 pm  코드 리뷰 및 KPT 작성
 * 21:00 pm Dev-log 작성
+<br>
 
 ## **휴식**
 
 1. 늦어도 1시에 취침한다
 
 1. 중간중간 틈틈히 스트레칭 한다
+<br>
 
 ## **커뮤니케이션**
 
@@ -26,6 +29,7 @@
 1.  오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
 1.  확실하지 않은 부분이 있다면 혼자 결정하지 말고 서로 공유하기
 1.  각자의 의견을 존중하며 배려하기
+<br>
 
 ## **Git**
 * Commit message
@@ -75,8 +79,8 @@ Add: [Client] #이슈번호 landing page
 ## **Lint 규칙**
 * semistandard 를 따릅니다. 
 <br>
+
 `주요 규칙`
-<br>
 
 * 변수이름(Camel-case) 사용
 * DB  & 생성자 이름(Camel-case) 사용 
@@ -105,6 +109,7 @@ Add: [Client] #이슈번호 landing page
 
   * Main branch에는 merge 금지
   * Feat/이슈넘버-기능명
+<br>
 
 # 브랜치 이름 형식
 종류|사용패턴|특징|
@@ -115,6 +120,7 @@ feature	|feature/이슈번호-이름  feature/1-branch-name	|dev에 병합
 hotfix	|	hotfix/이슈번호 hotfix/#911		|dev에 선병합 후 메인에 병합|
 
 
+<br>
 
 # Node & npm 버전
 ```
