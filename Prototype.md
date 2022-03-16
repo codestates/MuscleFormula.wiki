@@ -1,4 +1,5 @@
 랜딩 페이지
+<img width="672" alt="랜딩 페이지" src="https://user-images.githubusercontent.com/91522788/158536503-9e3dfb2c-e351-428b-a13c-5c9f0d8572b4.png">
 
 회원가입 페이지
 <img width="672" alt="랜딩 페이지" src="https://user-images.githubusercontent.com/91522788/158536216-d62341c4-2b9b-4234-860c-2d013f667b18.png">
