@@ -1,4 +1,4 @@
 # DB schema 
-[DB Schema 보러가기](h )
+[DB Schema 보러가기](https://dbdiagram.io/d/621dbb1354f9ad109a37fda9)
 
-![dbschema](https://user-images.githubusercontent.com/91522788/157567707-84c74774-9d57-413b-b59d-b4d4449bb78f.png)
+![dbschema](https://user-images.githubusercontent.com/69344905/158527566-a645f3f2-4265-4dba-b385-1d7cd2cb673a.png)
