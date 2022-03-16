@@ -1,4 +1,4 @@
-[API DOCS](https://app.gitbook.com/o/bBqQPla90lidYuOaKJBP/s/rWGFKl6AV6zFn28givQJ/user)
+[API DOCS](https://undefined-208.gitbook.io/api-docs/)
 <br>
 
 ※ API GITBOOK 사용했습니다.
