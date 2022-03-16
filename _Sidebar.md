@@ -8,7 +8,7 @@
   - [Requirements](https://github.com/codestates/GG/wiki/Requirements)
   - [🥫DB schema](https://github.com/codestates/GG/wiki/DB-schema)
   - [✍️Prototype](https://github.com/codestates/GG/wiki/Prototype)
-  - [Wireframe](https://github.com/codestates/Music-Flower/wiki/Wireframe)
+  - [Wireframe](https://github.com/codestates/GG/wiki/Wireframe)
   - [🖌️UI Design](https://github.com/codestates/GG/wiki/UI-Design)
   - [📖API](https://github.com/codestates/GG/wiki/API)
   - [📈 FlowChart](https://github.com/codestates/GG/wiki/Flow-Chart)
