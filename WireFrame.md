@@ -77,6 +77,3 @@
 <br>
 </div>
 </details>
-
-
-[Prototype 보러가기](https://www.figma.com/file/oNLkndcJJBaXj8m0htwIi4/Final_Project?node-id=0%3A1)
