@@ -10,7 +10,7 @@
   - [✍️Prototype](https://github.com/codestates/GG/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/Music-Flower/wiki/Wireframe)
   - [🖌️UI Design](https://github.com/codestates/GG/wiki/UI-Design)
-  - [API](https://github.com/codestates/GG/wiki/API)
+  - [📖API](https://github.com/codestates/GG/wiki/API)
   - [📈 FlowChart](https://github.com/codestates/GG/wiki/Flow-Chart)
   - [🌐FinalAppView](https://github.com/codestates/GG/wiki/FinalAppView)
 - [기술 레퍼런스](https://github.com/codestates/GG/wiki/References)
