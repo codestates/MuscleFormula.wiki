@@ -1,5 +1,6 @@
 
-![image](https://user-images.githubusercontent.com/69344905/158527800-731506cb-7296-4f97-8823-9970cf1d3711.png)
+![logo](https://user-images.githubusercontent.com/91522788/158544386-e2889ae7-6db8-4fde-a711-fc80ff31c925.png)
+![character](https://user-images.githubusercontent.com/91522788/158544408-c0e2d3e2-22fb-4225-aa46-e211d9fbc6a3.png)
 
  
 # GG🏃
