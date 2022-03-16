@@ -1,18 +1,18 @@
-- [홈](https://github.com/codestates/GG/wiki)
+- [🏠Home](https://github.com/codestates/GG/wiki)
 - 팀
-  - [Developers](https://github.com/codestates/GG/wiki/Work-Log)
-  - [Team Rule](https://github.com/codestates/GG/wiki/%F0%9F%9B%A0TeamRule%F0%9F%9B%A0)
+  - [🧑‍💻Developers](https://github.com/codestates/GG/wiki/Work-Log)
+  - [🤝🏻Teamrule](https://github.com/codestates/GG/wiki/Team-Rule)
 - Tech
-  - [stack](https://github.com/codestates/GG/wiki/%F0%9F%9B%A0)
+  - [🛠️stack](https://github.com/codestates/GG/wiki/Stack)
 - [기획]()
   - [Requirements](https://github.com/codestates/GG/wiki/Requirements)
   - [DB schema](https://github.com/codestates/GG/wiki/DB-schema)
   - [Prototype](https://github.com/codestates/GG/wiki/Prototype)
-  - [Wireframe](https://github.com/codestates/GG/wiki/Wireframe)
-  - [UI Design]()
-  - [Final App View](https://github.com/codestates/GG/wiki )
+  - [Wireframe](https://github.com/codestates/Music-Flower/wiki/Wireframe)
+  - [🖌️UI Design](https://github.com/codestates/GG/wiki/UI-Design)
   - [API](https://github.com/codestates/GG/wiki/API)
-  - [FlowChart](https://github.com/codestates/GG/wiki/Flow-Chart)
+  - [📈 FlowChart](https://github.com/codestates/GG/wiki/Flow-Chart)
+  - [🌐FinalAppView](https://github.com/codestates/GG/wiki/FinalAppView)
 - [기술 레퍼런스](https://github.com/codestates/GG/wiki/References)
   
 
