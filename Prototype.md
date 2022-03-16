@@ -6,8 +6,13 @@
 </div>
 </details>
 
-회원가입 페이지
-<img width="1073" alt="랜딩 페이지" src="https://user-images.githubusercontent.com/91522788/158536216-d62341c4-2b9b-4234-860c-2d013f667b18.png">
+<details>
+<summary> 회원가입 페이지</summary>
+<div markdown="1">
+<img width="1119" alt="회원가입 페이지" src="https://user-images.githubusercontent.com/91522788/158537108-33c76f96-a8be-4de4-a971-1a63a56ef25b.png">
+<br>
+</div>
+</details>
 
 로그인 페이지
 <img width="1073" alt="로그인 페이지" src="https://user-images.githubusercontent.com/91522788/158536232-514349a2-2ecf-4054-83dd-d084b1cfb323.png">
