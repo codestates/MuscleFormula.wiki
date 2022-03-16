@@ -24,7 +24,7 @@
 1. 본문은 50자마다 줄을 바꿔주세요.
 1. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
-### 💪🏽 커밋 규칙 예시
+### 🏃🏽‍♀️ 커밋 규칙 예시
 ```
 Add: [Client] #2 landing page
 
@@ -95,7 +95,7 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 ----
 # 💪🏽 버전 setting
 
-## Front-end && Back-end
+## 🏃🏻‍♂️Front-end && Back-end
 ![im hot](https://img.shields.io/badge/nodejs-v16.13.0-red) 
 <br>
 <img src="https://img.shields.io/badge/npm- v8.1.0-blue" alt="u cool"> 
