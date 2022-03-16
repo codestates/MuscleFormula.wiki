@@ -1,2 +1,31 @@
-![image](https://user-images.githubusercontent.com/69344905/155954844-c9e40442-88b6-4e30-95e7-56223178ffe5.png)
+랜딩 페이지
+
+회원가입 페이지
+<img width="672" alt="랜딩 페이지" src="https://user-images.githubusercontent.com/91522788/158536216-d62341c4-2b9b-4234-860c-2d013f667b18.png">
+
+로그인 페이지
+<img width="1073" alt="로그인 페이지" src="https://user-images.githubusercontent.com/91522788/158536232-514349a2-2ecf-4054-83dd-d084b1cfb323.png">
+
+메인 페이지
+<img width="1240" alt="메인 페이지" src="https://user-images.githubusercontent.com/91522788/158536249-dad69016-fcdd-4545-98d1-3179e674e1a8.png">
+
+상세 페이지
+<img width="1017" alt="상세 페이지" src="https://user-images.githubusercontent.com/91522788/158536280-9196e3c4-3213-4ba6-a4de-2f6f0cc939c8.png">
+
+운동 기록 페이지
+<img width="930" alt="운동기록 페이지" src="https://user-images.githubusercontent.com/91522788/158536318-ffd0a697-bf84-402f-9228-829c97de03d2.png">
+
+마이 페이지
+<img width="929" alt="마이 페이지" src="https://user-images.githubusercontent.com/91522788/158536349-32981b4a-c936-4e28-921e-ba02818c2074.png">
+
+공유 전 페이지
+<img width="906" alt="공유전 페이지" src="https://user-images.githubusercontent.com/91522788/158536362-6412774b-5e9c-48eb-a22d-0ae0b1d1c71b.png">
+
+게시물 작성 에디터
+<img width="947" alt="게시물 작성 에디터" src="https://user-images.githubusercontent.com/91522788/158536405-d267827a-259b-4412-82bc-a15dd069d65a.png">
+
+메신저 페이지
+<img width="916" alt="메신저 페이지" src="https://user-images.githubusercontent.com/91522788/158536423-7ce20e3c-2a82-456a-95c5-e7172e821781.png">
+
+
 [Prototype 보러가기](https://www.figma.com/file/oNLkndcJJBaXj8m0htwIi4/Final_Project?node-id=0%3A1)
