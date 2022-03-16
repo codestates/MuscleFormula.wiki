@@ -4,7 +4,7 @@
 
 
  ### 김경연 [`kimkyoungyeon`](https://github.com/kim-kyoungyeon)
-* position : Backend 
+* position : Front-end 
 * Stack : NODE.js, EXPRESS, MYSql, Sequelize
 * contributions
   * User controller작성, API작성, DB스키마 작성, DB 시드 삽입 
@@ -24,7 +24,7 @@
 <br>
 
  ### 손태권 [`KAPUIST`](https://github.com/KAPUIST)
-* position : Frontend 
+* position : Back-end 
 * Stack: React, React(Hook) Typescript, AWS
 * contributions
   *  랜딩 및 로그인 페이지 작성, 서버-클라이언트 연결, 전체 CSS조정, AWS EC2 서버 배포
@@ -45,7 +45,7 @@
 
 
 ### 양지윤 [`jiyuunyang`](https://github.com/jiyuunyang)
-* position : Backend 
+* position : Front-end 
 * Stack : NODE js, EXPRESS, MYSql, Sequelize, AWS
 * contributions
   *  Post controller작성, API작성, DB스키마 작성, DB모델 구축, AWS S3 클라이언트 배포
@@ -66,7 +66,7 @@
 
 
 ### 추옹욱 [`ChooHongWook`](https://github.com/ChooHongWook)
-* position : Frontend 
+* position : Back-end 
 * Stack: React, React(Hook), Styled-Component
 * contributions
   * 메인페이지 검색기능, CSS, 노래검색기능, 수정페이지 정보유지기능
