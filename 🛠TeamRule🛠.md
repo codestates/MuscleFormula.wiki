@@ -1,10 +1,10 @@
-# 🎵 Musicker 라면?
+# 💪🏽 GG 라면?
 * 지성인으로서 행동한다
 * 경어를 사용한다.
 * 부정적인 언어를 사용하지 않는다 
 * 긍정적인 마인드
 
-# 📀 휴식 규칙
+# 👟 휴식 규칙
 
 * 48시간 내에 사다리 타기를 통해 의견충돌을 해결한다
 
@@ -12,7 +12,7 @@
 
 * 전반적인 컨디션 조절에 신경쓴다
 
-# 📀 커밋 메시지 규칙
+# 👟 커밋 메시지 규칙
 
 커밋 메시지는 제목과 본문으로 나누어 집니다. 한 줄만 작성해도 설명이 충분하다면 제목만으로도 괜찮습니다. 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. 다음은 제목과 본문을 작성하는 규칙입니다.
 
@@ -31,7 +31,7 @@ Add: [Client] #2 landing page
 !BREAKING CHANGE: [Server]  #5 change API arguments
 ```
 
-# 📀 태그 규칙
+# 👟 태그 규칙
 
 태그이름|설명
 |--|--|
@@ -48,7 +48,7 @@ Rename|파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경
 Remove|파일 혹은 폴더를 삭제하는 작업만 수행한 경우
 DevSave| commit 시 중간저장 할 경우 
 
-# 📀 Lint 규칙 
+# 👟 Lint 규칙 
 * semistandard 를 따릅니다. 
 <br>
 주요 규칙
@@ -64,7 +64,7 @@ DevSave| commit 시 중간저장 할 경우
 * 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
 * * 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
 ---
-# 📀 브랜치 이름 형식
+# 👟 브랜치 이름 형식
 종류|사용패턴|특징|
 |--|--|--|
 main |	main	|프로덕션 스냅샷 가장 최신의 배포된 버전|
@@ -73,7 +73,7 @@ feature	|feature/이슈번호-이름  feature/1-branch-name	|dev에 병합
 hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 
 ---
-# 📀 회의
+# 👟 회의
  시간 |	내용|
 |--|--|
 09:00|오늘 일정 및 이슈 공유|
@@ -87,15 +87,15 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 매주 수요일 |저녁은 개인 Error Handling Card 작성|
 
 ---
-# 📀 PR 규칙
+# 👟 PR 규칙
 
 [Client] / #89 / edit: readme <br>
 [Server] / #89 / edit: readme
 
 ----
-# 📀 버전 setting
+# 👟 버전 setting
 
-## 💿Front-end && Back-end
+## Front-end && Back-end
 ![im hot](https://img.shields.io/badge/nodejs-v16.13.0-red) 
 <br>
 <img src="https://img.shields.io/badge/npm- v8.1.0-blue" alt="u cool"> 
