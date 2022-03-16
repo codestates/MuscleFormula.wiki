@@ -50,9 +50,8 @@ DevSave| commit 시 중간저장 할 경우
 
 # 💪🏽 Lint 규칙 
 * semistandard 를 따릅니다. 
-<br>
-주요 규칙
-<br>
+
+### 🏃🏻주요 규칙
 
 * 변수이름(Camel-case) 사용
 * DB  & 생성자 이름(PascalCase & Camel-case) 병용 
@@ -95,7 +94,7 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 ----
 # 💪🏽 버전 setting
 
-## 🏃🏻‍♂️Front-end && Back-end
+### 🏃🏻‍♂️Front-end && Back-end
 ![im hot](https://img.shields.io/badge/nodejs-v16.13.0-red) 
 <br>
 <img src="https://img.shields.io/badge/npm- v8.1.0-blue" alt="u cool"> 
