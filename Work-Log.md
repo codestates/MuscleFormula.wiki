@@ -5,9 +5,9 @@
 
  ### 김경연 [`kimkyoungyeon`](https://github.com/kim-kyoungyeon)
 * position : Front-end 
-* Stack : NODE.js, EXPRESS, MYSql, Sequelize
+* Stack : 추후작성
 * contributions
-  * User controller작성, API작성, DB스키마 작성, DB 시드 삽입 
+  * 추후작성
   
 <div align=left> 
 <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
@@ -25,9 +25,9 @@
 
  ### 손태권 [`KAPUIST`](https://github.com/KAPUIST)
 * position : Back-end 
-* Stack: React, React(Hook) Typescript, AWS
+* Stack: 추후작성
 * contributions
-  *  랜딩 및 로그인 페이지 작성, 서버-클라이언트 연결, 전체 CSS조정, AWS EC2 서버 배포
+  *  추후작성
  <div align=left> 
 <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=blue">
@@ -46,9 +46,9 @@
 
 ### 양지윤 [`jiyuunyang`](https://github.com/jiyuunyang)
 * position : Front-end 
-* Stack : NODE js, EXPRESS, MYSql, Sequelize, AWS
+* Stack : 추후작성
 * contributions
-  *  Post controller작성, API작성, DB스키마 작성, DB모델 구축, AWS S3 클라이언트 배포
+  *  추후작성
 
 <div align=left> 
 <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
@@ -67,9 +67,9 @@
 
 ### 추옹욱 [`ChooHongWook`](https://github.com/ChooHongWook)
 * position : Back-end 
-* Stack: React, React(Hook), Styled-Component
+* Stack: 추후작성
 * contributions
-  * 메인페이지 검색기능, CSS, 노래검색기능, 수정페이지 정보유지기능
+  * 추후작성
  <div align=left> 
 <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=blue">
