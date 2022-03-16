@@ -73,7 +73,7 @@
 <details>
 <summary> 메신저 페이지</summary>
 <div markdown="1">
-<img width="820" alt="메신저 페이지" src="https://user-images.githubusercontent.com/91522788/158536423-7ce20e3c-2a82-456a-95c5-e7172e821781.png">
+<img width="820" alt="메신저 페이지" src="https://user-images.githubusercontent.com/91522788/158538557-77f941a2-3a4a-4fbc-97ba-1f75c2014b02.png">
 <br>
 </div>
 </details>
