@@ -1,5 +1,9 @@
-[API DOCS](주소창 입력)
-※ 위와같이 링크를 넣게 될 경우, 반드시 "접근권한"을 공개로 해주셔야 합니다.
+[API DOCS](http)
+<br>
+
+※ API GITBOOK 사용했습니다.
+
+
 
 <details>
 <summary> User</summary>
