@@ -55,7 +55,7 @@
 </details>
 
 <details>
-<summary> 공유 전 페이지</summary>
+<summary> 운동일지 확인 페이지</summary>
 <div markdown="1">
 <img width="820" alt="공유전 페이지" src="https://user-images.githubusercontent.com/91522788/158536362-6412774b-5e9c-48eb-a22d-0ae0b1d1c71b.png">
 <br>
