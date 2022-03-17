@@ -5,7 +5,7 @@
 - Tech
   - [🛠️stack](https://github.com/codestates/GG/wiki/Stack)
 - [기획]()
-  - [Requirements](https://github.com/codestates/GG/wiki/Requirements)
+  - [✅Requirements](https://github.com/codestates/GG/wiki/Requirements)
   - [🥫DB schema](https://github.com/codestates/GG/wiki/DB-schema)
   - [✍️WireFrame](https://github.com/codestates/GG/wiki/WireFrame)
   - [🖌️UI Design](https://github.com/codestates/GG/wiki/UI-Design)
