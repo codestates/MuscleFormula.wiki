@@ -7,3 +7,4 @@ Redux|	https://redux.js.org/introduction/getting-started|
 express|	https://expressjs.com/en/guide/routing.html|
 jwt|	https://www.npmjs.com/package/jsonwebtoken|
 styled-components|	https://github.com/styled-components/styled-components|
+type-orm|https://typeorm.io/#/|
