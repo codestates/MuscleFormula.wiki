@@ -8,3 +8,5 @@ express|	https://expressjs.com/en/guide/routing.html|
 jwt|	https://www.npmjs.com/package/jsonwebtoken|
 styled-components|	https://github.com/styled-components/styled-components|
 type-orm|https://typeorm.io/#/|
+npm Docs |https://docs.npmjs.com/|
+dotenv|https://www.npmjs.com/package/dotenv|
