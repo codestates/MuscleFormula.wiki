@@ -1,4 +1,4 @@
-[wireFrame](https://www.figma.com/file/oNLkndcJJBaXj8m0htwIi4/Final_Project?node-id=0%3A1)
+[Project Prototype](https://www.figma.com/file/oNLkndcJJBaXj8m0htwIi4/Final_Project?node-id=0%3A1)
 <details>
 <summary> 랜딩 페이지</summary>
 <div markdown="1">
