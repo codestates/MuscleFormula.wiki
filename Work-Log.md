@@ -60,11 +60,20 @@
 <br>
 
 
-### 추옹욱 [`ChooHongWook`](https://github.com/ChooHongWook)
+### 추홍욱 [`ChooHongWook`](https://github.com/ChooHongWook)
 * position : Full-stack 
 * Stack:  Typescript, Express, React, Redux-toolkit, Styled-Component
 * contributions
-  * 추후작성
+  * typeORM을 이용한 entity구성
+  * OneToMany를 이용한 관계 구성
+  * Post, User, Comment CRUD 엔드포인트 작성
+  * 회원가입 페이지 유효성 검사 
+  * 회원가입시 사용하고자하는 닉네임이 변할때 마다 
+    사용가능한지여부 확인
+  * Detail page, Editor page 기능 작성
+  * Detail page에서 좋아요와 댓글 작성 및 확인기능 작성
+
+
  <div align=left> 
 <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=VSCode&logoColor=black">
