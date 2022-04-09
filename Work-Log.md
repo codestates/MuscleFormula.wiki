@@ -63,7 +63,7 @@
 
 ### 추홍욱 [`ChooHongWook`](https://github.com/ChooHongWook)
 * position : Full-stack 
-* Stack:  Typescript, Express, React, Redux-toolkit, Styled-Component
+* Stack:  Typescript, Express, TypeORM, Mysql, React, Redux-toolkit, Styled-Component
 * contributions
   * typeORM을 이용한 entity구성
   * OneToMany를 이용한 관계 구성
@@ -71,7 +71,7 @@
   * 회원가입 페이지 유효성 검사 
   * 회원가입시 사용하고자하는 닉네임이 변할때 마다 
     사용가능한지여부 확인
-  * Detail page, Editor page 기능 작성
+  * Detail page, Editor page 기능 및 css틀 작성
   * Detail page에서 좋아요와 댓글 작성 및 확인기능 작성
 
 
