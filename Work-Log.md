@@ -25,19 +25,20 @@
 
  ### 손태권 [`KAPUIST`](https://github.com/KAPUIST)
 * position : Back-end 
-* Stack: Typescript, TypeORM, Express, Multer
+* Stack: Typescript, TypeORM, Express, Node.js, Mysql, AWS, Styled-Component
 * contributions
-  *  추후 작성
+  * typeORM을 이용한 entity구성
+  * OneToMany를 이용한 관계 구성
+  * CASADE를 이용한 연관 데이터 삭제
+  * 토큰기반 인증 구현
+  * Google OAUTH 구현
+  * 로그인, 유저, 유저운동기록, 포스트, 좋아요 CRUD 구현
+  * 데이터베이스 연결
+* AWS 배포
+  * S3, CloudFront를 이용한 CDN 구축 및 정적 파일 배포
+  * EC2, ELB, ACM을 이용, SSL, TLS를 적용한 HTTPS 통신
+  * Route 53을 이용한 호스팅 및 도메인 연결
  <div align=left> 
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=VSCode&logoColor=black">
-<img src="https://img.shields.io/badge/NodeJS-339933?style=for-the-badge&logo=NodeJS&logoColor=green">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=yellow">
-<img src="https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=GitBook&logoColor=black">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=skyblue">
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=Express&logoColor=white">
-<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=AWS&logoColor=black">
-<img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
  </div>
 </details>
 <br>
