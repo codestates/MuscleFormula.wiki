@@ -29,15 +29,6 @@
 
 
 <details>
-<summary> Chats </summary>
-<div markdown="1">
-
-![image](이미지)
-</div>
-</details>
-
-
-<details>
 <summary> UserRecords </summary>
 <div markdown="1">
 
@@ -45,14 +36,6 @@
 </div>
 </details>
 
-
-<details>
-<summary> Rooms </summary>
-<div markdown="1">
-
-![image](이미지)
-</div>
-</details>
 
 
 
