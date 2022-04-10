@@ -56,6 +56,7 @@
 <summary> 회원정보 관리 </summary>
 <div markdown="1">
 </details>
+</div>
  <details>
  <summary> 닉네임 변경 </summary>
  
@@ -70,11 +71,12 @@
  <details>
 <summary> 회원 탈퇴 </summary>
 
-
 ![재로그인_탈퇴](https://user-images.githubusercontent.com/69344905/162612976-55360a7b-e4e4-4875-9956-4846e9ebafed.gif)
 
- </details>
 </div>
+</details>
+
+</details>
 </details>
 
 -----
@@ -114,15 +116,20 @@
  <summary> 운동 종목 입력 </summary>
 
 ![운동종목_따로](https://user-images.githubusercontent.com/69344905/162613877-d9585d62-90f3-4924-97e1-ab06bea735e7.gif)
- </details>
+
 </div>
 </details>
+
+</details>
+</details>
+
 
 -----
 <details>
 <summary> 공유하기 페이지</summary>
 <div markdown="1">
 </details>
+
  <details>
  <summary> 날짜별 운동 기록 선택 </summary>
 
@@ -135,14 +142,13 @@
 <details>
 <summary> 게시물 상세 페이지 </summary>
 <div markdown="1">
-
+</details>
  <details>
 <summary> 게시물 등록 </summary>
 
 ![공유_하는_과정](https://user-images.githubusercontent.com/69344905/162614363-8200e76e-3fcc-4432-8021-3477e09a6614.gif)
  </details>
 
-</details>
  <details>
 <summary> 게시물 수정 및 삭제 </summary>
 
@@ -163,9 +169,11 @@
 
 ![마이페이지_기록](https://user-images.githubusercontent.com/69344905/162613270-a0e887e8-a79c-4a96-8824-71de8882c497.gif)
  </details>
- <details>
-<summary> 공유한 글 목록</summary>
  
+<details>
+<summary> 공유한 글 목록</summary>
+
+
 ![공유한_포스트_마이페이지 ](https://user-images.githubusercontent.com/69344905/162613309-a7929660-1118-46c9-bbc3-10150306d93f.gif)
  </details>
  <details>
@@ -174,10 +182,10 @@
 ![좋아요_댓글_수정_마이페이지](https://user-images.githubusercontent.com/69344905/162613292-04f9533d-4f9c-4d33-bc62-ff8eef90e375.gif)
 
  </details>
-
+  </details>
 </div>
-</details>
 
  
+ -----
 
  
