@@ -1,40 +1,7 @@
-[API DOCS](https://undefined-226.gitbook.io/untitled/)
+[Muscle Formula!](https://undefined-226.gitbook.io/untitled/)
 <br>
 
 ※ API GITBOOK 사용했습니다.
-
-
-
-<details>
-<summary> User</summary>
-<div markdown="1">
-
-![image]( 입력부탁 )
- <br> //안넣어도 무관
- 
-
-
-  
-</div>
-</details>
-
-<details>
-<summary> Post</summary>
-<div markdown="1"> 
- 
-![image](입력부탁)
- 
-</div>
-</details>
-
-
-<details>
-<summary> UserRecords </summary>
-<div markdown="1">
-
-![image](이미지)
-</div>
-</details>
 
 
 
