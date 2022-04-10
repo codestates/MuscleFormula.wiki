@@ -1,4 +1,7 @@
 # 일반유저 APP VIEW
+
+ > 고화질 gif이라, 로딩하는 시간이 걸립니다. 이 점 양해부탁드립니다. 
+
 <details>
 <summary> 랜딩페이지</summary>
 <div markdown="1">
