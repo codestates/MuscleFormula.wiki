@@ -178,22 +178,6 @@
 </div>
 </details>
 
-----
-
-
-# 관리자 계정 
-
-<details>
-<summary>   관리 </summary>
-<div markdown="1">
-</details>
  
-<details>
-<summary>  게시물 관리 </summary>
-<div markdown="1">
-이미지삽입
-</details>
- 
-</div>
-</details>
 
+ 
