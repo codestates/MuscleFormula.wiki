@@ -3,6 +3,7 @@
 
 
 
+
  ### 김경연 [`kimkyoungyeon`](https://github.com/kim-kyoungyeon)
 * position : Front-end 
 * Stack : Typescript, React, Styled-Component, CSS
@@ -88,5 +89,10 @@
    </div>
 </details>
 <br>
+
+##### COMMON TOOLS
+![Generic badge](https://img.shields.io/badge/npm-16.13.0-green.svg) <br/>
+![Generic badge](https://img.shields.io/badge/node-8.1.0-green.svg)<br/>
+![Generic badge](https://img.shields.io/badge/prettier-1-green.svg)
 
 
