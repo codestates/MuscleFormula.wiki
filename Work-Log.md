@@ -9,19 +9,8 @@
 * Stack : Typescript, React, Styled-Component, CSS
 * contributions
   * SR, 일정 관리, 랜딩 페이지, 푸터 작성
-  
-<div align=left> 
-<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=blue">
-<img src="https://img.shields.io/badge/NodeJS-339933?style=for-the-badge&logo=NodeJS&logoColor=green">
-<img src="https://img.shields.io/badge/ReactApp-09D3AC?style=for-the-badge&logo=ReactApp&logoColor=blue">
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=VSCode&logoColor=black">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=yellow">
-<img src="https://img.shields.io/badge/StyledComponent-DB7093?style=for-the-badge&logo=styledComponent&logoColor=pink">
-<img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</div>
-</details>
+<img alt ="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=black">
+<img alt ="React Router" src="https://img.shields.io/badge/React Router-CA4245?style=for-the-badge&logo=React Router&logoColor=green">
 <br>
 
  ### 손태권 [`KAPUIST`](https://github.com/KAPUIST)
@@ -39,10 +28,14 @@
   * S3, CloudFront를 이용한 CDN 구축 및 정적 파일 배포
   * EC2, ELB, ACM을 이용, SSL, TLS를 적용한 HTTPS 통신
   * Route 53을 이용한 호스팅 및 도메인 연결
- <div align=left> 
- </div>
-</details>
 <br>
+ <div align=left> 
+<img alt ="macOS" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macOS&logoColor=white">
+<img src="https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=GitBook&logoColor=black">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=skyblue">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=Express&logoColor=white">
+<img alt="Amazon AWS" src="https://img.shields.io/badge/Amazon AWS-32F3E?style=for-the-badge&logo=Amazon AWS&logoColor=black">
+</div>
 
 
 ### 양지윤 [`jiyuunyang`](https://github.com/jiyuunyang)
@@ -57,6 +50,9 @@
   *  CSS 전반 관리
 
 <div align=left> 
+<img alt ="macOS" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macOS&logoColor=white">
+<img alt="Redux-Toolkit" src="https://img.shields.io/badge/Redux-Toolkit-764ABC.svg?&style=for-the-badge&logo=Redux&logoColor=pink"/>
+<img alt ="React Router" src="https://img.shields.io/badge/React Router-CA4245?style=for-the-badge&logo=React Router&logoColor=green">
  </div>
 </details>
 <br>
@@ -76,23 +72,51 @@
   * Detail page에서 좋아요와 댓글 작성 및 확인기능 작성
 
 
+
  <div align=left> 
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=VSCode&logoColor=navy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=VSCode&logoColor=black">
-<img src="https://img.shields.io/badge/NodeJS-339933?style=for-the-badge&logo=NodeJS&logoColor=green">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=yellow">
+<img alt ="macOS" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macOS&logoColor=white">
 <img src="https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=GitBook&logoColor=black">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=skyblue">
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=Express&logoColor=white">
-<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=AWS&logoColor=black">
-<img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-   </div>
-</details>
+<img alt="Amazon AWS" src="https://img.shields.io/badge/Amazon AWS-32F3E?style=for-the-badge&logo=Amazon AWS&logoColor=black">
+
+</div>
+
 <br>
 
+
 ##### COMMON TOOLS
+
 ![Generic badge](https://img.shields.io/badge/npm-16.13.0-green.svg) <br/>
 ![Generic badge](https://img.shields.io/badge/node-8.1.0-green.svg)<br/>
 ![Generic badge](https://img.shields.io/badge/prettier-1-green.svg)
 
+<div align=center> 
 
+<img alt ="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=navy">
+<img alt ="Zoom" src="https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=Zoom&logoColor=skyblue"> 
+
+<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
+<img alt = "Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=green">
+<img alt = "Visual Studio Code" src="https://img.shields.io/badge/Visual Studio Code-007ACC?style=for-the-badge&logo=Visual Studio Code&logoColor=navy">
+<img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E.svg?&style=for-the-badge&logo=Figma&logoColor=white"/>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6.svg?&style=for-the-badge&logo=TypeScript&logoColor=white"/>
+<img alt="Git" img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
+<img alt ="Github" src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=Github&logoColor=white">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=blue">
+<img alt ="styled-components" src="https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=pink">
+<img alt ="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=black">
+
+
+</div>
+
+
+ 
+
+
+   </div>
+</details>
+ 
+
+
+ 
