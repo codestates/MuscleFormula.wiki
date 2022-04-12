@@ -89,7 +89,7 @@
 
 ![Generic badge](https://img.shields.io/badge/npm-16.13.0-green.svg) <br/>
 ![Generic badge](https://img.shields.io/badge/node-8.1.0-green.svg)<br/>
-![Generic badge](https://img.shields.io/badge/prettier-1-green.svg)
+![Generic badge](https://img.shields.io/badge/prettier-9.5.0-green.svg)
 
 <div align=center> 
 
