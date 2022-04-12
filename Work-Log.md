@@ -1,5 +1,5 @@
 # 팀원소개 
-> Music-Flower Developers!
+> Muscle Formula Developers!
 
 
 
