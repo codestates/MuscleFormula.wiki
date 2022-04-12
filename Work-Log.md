@@ -91,7 +91,7 @@
 ![Generic badge](https://img.shields.io/badge/node-8.1.0-green.svg)<br/>
 ![Generic badge](https://img.shields.io/badge/prettier-9.5.0-green.svg)
 
-<div align=center> 
+<div align=left> 
 
 <img alt ="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=navy">
 <img alt ="Zoom" src="https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=Zoom&logoColor=skyblue"> 
